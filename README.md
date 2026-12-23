@@ -19,7 +19,7 @@
 
 ## 在线访问
 
-GitHub Pages 地址：<https://999955gii00.github.io/new-year-2027/>
+GitHub Pages 地址：<https://999955gii00.github.io/new-year-cards-2027/>
 
 ## 自定义
 
